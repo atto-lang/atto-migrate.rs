@@ -25,3 +25,9 @@ Run the tests with `cargo test --locked`.
 ## Current scope
 
 This migration handles lexical spelling changes. It does not resolve symbols or decide whether a change is semantically valid.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
+
+Identifiers are limited to 256 bytes and output to 4 MiB. Non-ASCII token neighbors are left intact.
