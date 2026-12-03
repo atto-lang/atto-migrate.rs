@@ -1,0 +1,3 @@
+val old = old_fn("old"); // old
+/* old /* nested old */ */
+old();
