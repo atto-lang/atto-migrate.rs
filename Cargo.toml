@@ -1,5 +1,4 @@
-[package]
-name = "atto-migrate"
-version = "0.1.0"
-edition = "2021"
-publish = false
+[workspace]
+members = ["cli"]
+default-members = ["cli"]
+resolver = "2"

@@ -120,7 +120,7 @@ mod tests {
     fn example() {
         assert_eq!(
             run(
-                include_str!("../examples/input.txt"),
+                include_str!("../../examples/input.txt"),
                 &["old".to_owned(), "renamed".to_owned()]
             )
             .unwrap(),
